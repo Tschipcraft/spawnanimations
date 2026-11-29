@@ -1,2 +1,3 @@
 - **Added support for Minecraft 26.4.x** ❄️
+  - **Added the Frostbite to the dig up animation**
   - Bumped pack format and protocol version
