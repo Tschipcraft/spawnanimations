@@ -15,12 +15,17 @@ execute if block ~ ~ ~ #minecraft:leaves run playsound minecraft:block.grass.bre
 execute if block ~ ~ ~ #minecraft:base_stone_overworld run playsound minecraft:block.stone.break hostile @a ~ ~ ~ 0.85 0.6
 execute if block ~ ~ ~ #minecraft:stone_bricks run playsound minecraft:block.stone.break hostile @a ~ ~ ~ 0.85 0.6
 execute if block ~ ~ ~ minecraft:cobblestone run playsound minecraft:block.stone.break hostile @a ~ ~ ~ 0.85 0.6
+execute if block ~ ~ ~ minecraft:calcite run playsound minecraft:block.calcite.break hostile @a ~ ~ ~ 0.85 0.6
 # Other
 execute if block ~ ~ ~ minecraft:hay_block run playsound minecraft:block.grass.break hostile @a ~ ~ ~ 0.85 0.6
 execute if block ~ ~ ~ #minecraft:wool run playsound minecraft:block.wool.break hostile @a ~ ~ ~ 0.85 0.6
 execute if block ~ ~0.3 ~ minecraft:snow run playsound minecraft:block.snow.break hostile @a ~ ~ ~ 0.85 0.6
 execute if block ~ ~ ~ minecraft:snow_block unless block ~ ~0.3 ~ minecraft:snow run playsound minecraft:block.snow.break hostile @a ~ ~ ~ 0.85 0.5
-execute if block ~ ~ ~ #minecraft:ice run playsound minecraft:block.glass.break hostile @a ~ ~ ~ 0.85 0.7
+execute if block ~ ~ ~ minecraft:ice run playsound minecraft:block.ice.break hostile @a ~ ~ ~ 0.85 0.7
+execute if block ~ ~ ~ minecraft:blue_ice run playsound minecraft:block.blue_ice.break hostile @a ~ ~ ~ 0.85 0.7
+execute if block ~ ~ ~ minecraft:brittle_ice run playsound minecraft:block.brittle_ice.break hostile @a ~ ~ ~ 0.85 0.7
+execute if block ~ ~ ~ minecraft:frosted_ice run playsound minecraft:block.frosted_ice.break hostile @a ~ ~ ~ 0.85 0.7
+execute if block ~ ~ ~ #minecraft:ice unless block ~ ~ ~ minecraft:ice unless block ~ ~ ~ minecraft:blue_ice unless block ~ ~ ~ minecraft:brittle_ice unless block ~ ~ ~ minecraft:frosted_ice run playsound minecraft:block.packed_ice.break hostile @a ~ ~ ~ 0.85 0.7
 execute if block ~ ~ ~ minecraft:obsidian run playsound minecraft:block.stone.break hostile @a ~ ~ ~ 0.85 0.4
 execute if block ~ ~ ~ minecraft:slime_block run playsound minecraft:block.slime_block.break hostile @a ~ ~ ~ 0.85 0.4
 

@@ -34,6 +34,12 @@
         "directory": "overlay_pre_111"
       },
       {
+        "formats": [45,123],
+        "min_format": 45,
+        "max_format": 123,
+        "directory": "overlay_pre_124"
+      },
+      {
         "formats": [45,48],
         "min_format": 45,
         "max_format": 48,

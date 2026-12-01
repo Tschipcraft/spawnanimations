@@ -15,6 +15,7 @@ execute if block ~ ~ ~ #minecraft:leaves run particle block{block_state:"minecra
 # Stone
 execute if block ~ ~ ~ #minecraft:stone_bricks run particle block{block_state:"minecraft:stone_bricks"} ~ ~0.2 ~ 0.1 0 0.1 1 9 normal
 execute if block ~ ~ ~ #minecraft:base_stone_overworld run particle block{block_state:"minecraft:stone"} ~ ~0.2 ~ 0.1 0 0.1 1 9 normal
+execute if block ~ ~ ~ minecraft:calcite run particle block{block_state:"minecraft:calcite"} ~ ~0.2 ~ 0.1 0 0.1 1 9 normal
 execute if block ~ ~ ~ minecraft:cobblestone run particle block{block_state:"minecraft:cobblestone"} ~ ~0.2 ~ 0.1 0 0.1 1 9 normal
 # Other
 execute if block ~ ~ ~ minecraft:hay_block run particle block{block_state:"minecraft:hay_block"} ~ ~0.2 ~ 0.1 0 0.1 1 9 normal

@@ -1,3 +1,5 @@
 - **Added support for Minecraft 26.4.x** ❄️
   - **Added the Frostbite to the dig up animation**
+  - Ice blocks play their new break sounds
   - Bumped pack format and protocol version
+- Added calcite to supported blocks
