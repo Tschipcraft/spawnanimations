@@ -5,6 +5,7 @@
     "minecraft:zombie",
     "minecraft:husk",
     "minecraft:drowned",
+    {"id": "minecraft:frostbite", "required": false},
     "minecraft:skeleton",
     "minecraft:stray",
     {"id": "minecraft:bogged", "required": false},
